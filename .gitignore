@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+data/
+models/
+outputs/
+output/
+reports/
+*.npy
+*.npz
+*.xyz
+*.lammpstrj
+*.log
